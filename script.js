@@ -58,8 +58,9 @@ const BOOKING_URL = '';
   const draftText = document.getElementById('draft-text');
   const draftLink = document.getElementById('draft-link');
   const serviceNames = {
-    automation: 'Automate a process',
-    delivery: 'AI and automation project delivery',
+    automation: 'Business process automation',
+    delivery: 'Fractional AI delivery management',
+    discovery: 'AI discovery & implementation planning',
     both: 'Not sure yet / help defining the scope'
   };
   form.hidden = false;
@@ -81,7 +82,7 @@ const BOOKING_URL = '';
     const body = 'Hi Saahil,\n\nI’m interested in: ' + selectedService + '.\n\n'
       + 'What’s getting stuck:\n' + description + '\n\n'
       + (context.value.trim() ? 'Tools, team & timing:\n' + context.value.trim() + '\n\n' : '')
-      + 'Could we discuss the scope, your availability, and a quote?';
+      + 'Could we discuss the scope, your availability, and next steps?';
     const subject = 'Project inquiry — ' + selectedService;
     draftText.textContent = body;
     draftLink.href = 'mailto:gupta.saahil97@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
